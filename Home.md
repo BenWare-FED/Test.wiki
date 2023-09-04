@@ -1,2 +1,1 @@
-Welcome to the Test wiki!
-Sample text
+Welcome to Benjamin Ware's system fundamentals journal.
