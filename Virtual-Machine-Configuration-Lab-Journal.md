@@ -14,7 +14,8 @@
      B) A virtual machine is software that allows for another operating system to be on a device via creating virtual desktops that simulate the physical 
         components off of a single server. If multiply virtual machines were to be opened on one server, each VM would be completely separate from the 
         others and the physical resources that the server contains would be equally split between the VMs.
-        Source: “VDI VS VM: Understanding the Differences: Macstadium Blog.” MacStadium, MacStadium, 26 July 2023, www.macstadium.com/blog/what-is-vdi. 
+        
+Source: “VDI VS VM: Understanding the Differences: Macstadium Blog.” MacStadium, MacStadium, 26 July 2023, www.macstadium.com/blog/what-is-vdi. 
 
 3)
      A) One of the required tasks for this lab was downloading a version of Unbuntu Linux to then be used to create a virtual machine.
