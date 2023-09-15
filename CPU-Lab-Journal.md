@@ -1,0 +1,1 @@
+For this lab, I used a CPU emulator to better understand how a CPU works with data and what the processes the cp goes through when processing data. I did not run into any problems during the lab and I found the process that the CPU uses interesting. The Lab had me working through the very basics of how CPU processes commands to moves, adds and compares data.
